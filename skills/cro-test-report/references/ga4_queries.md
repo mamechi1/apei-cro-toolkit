@@ -19,9 +19,10 @@ session-level diagnostic, and every output built from them must be labeled as su
 1. **GA MCP** (`google-analytics:run_report`) — primary.
 2. **Direct Data API** — proven fallback when the MCP is down. The user's ADC token
    works: see the PowerShell block at the bottom. Ask the user to run it and upload
-   the JSON (Claude stays MCP-only — never run it via shell on the user's machine).
-3. **Codex (internal browser)** with GA4 open — last resort for a 4-dimension
-   cross-tab; slow. Claude never drives a browser.
+   the JSON (Claude never runs it via shell on the user's machine).
+3. **browser-apei** (Claude's Playwright browser for APEI) with GA4 open — last
+   resort for a 4-dimension cross-tab; slow. Codex's internal browser only as a
+   specific necessary fallback (for example when browser-apei is unavailable).
 
 If the MCP times out (4-min no-response), do NOT keep retrying — go to fallback 2
 and tell the user their MCP needs a restart/log check. Known failure modes from
