@@ -1,0 +1,286 @@
+{
+ "checked": "December 15, 2026, 7:50 AM CT",
+ "source": "Asana project 1214706069876945",
+ "lanes": [
+  {
+   "key": "Planning",
+   "color": "#64748b",
+   "hint": "Scoped and scheduled, not built yet"
+  },
+  {
+   "key": "Production-CRO/UX",
+   "color": "#0ea5e9",
+   "hint": "CRO / UX building the variation"
+  },
+  {
+   "key": "Production-Dev",
+   "color": "#6366f1",
+   "hint": "Dev building the variation"
+  },
+  {
+   "key": "QA",
+   "color": "#a855f7",
+   "hint": "Built, in QA or waiting on approval"
+  },
+  {
+   "key": "Ready To Go Live",
+   "color": "#14b8a6",
+   "hint": "Approved, waiting to launch"
+  },
+  {
+   "key": "Live",
+   "color": "#2563eb",
+   "hint": "Running now. Check with CRO before touching these pages"
+  },
+  {
+   "key": "Recommend Ending",
+   "color": "#d97706",
+   "hint": "Recommended to end, awaiting the decision to stop"
+  },
+  {
+   "key": "Showcase",
+   "color": "#7c3aed",
+   "hint": "Ended, results being written up"
+  },
+  {
+   "key": "Personalization",
+   "color": "#0891b2",
+   "hint": "Running as an Optimizely personalization"
+  },
+  {
+   "key": "Winner (Needs Dev Cleanup)",
+   "color": "#16a34a",
+   "hint": "Won. Dev hardcodes the winner and removes test code"
+  },
+  {
+   "key": "Losers (Dev Cleanup)",
+   "color": "#dc2626",
+   "hint": "Did not win. Dev removes the variation code"
+  }
+ ],
+ "tests": [
+  {
+   "gid": "1221089446026003",
+   "lane": "Planning",
+   "school": "RAS",
+   "channel": "LP",
+   "rh": "11404",
+   "title": "Florida State Landing Page (Holiday Test)",
+   "where": "URL TBD",
+   "taskName": "CRO | RAS | LP | Florida State Landing Page (Holiday Test) | URL TBD (11404)",
+   "live": null,
+   "end": null,
+   "status": "",
+   "winner": "",
+   "device": "",
+   "metric": "",
+   "build": "",
+   "hypothesis": "",
+   "urls": [],
+   "asana": "https://app.asana.com/1/1104986434757437/project/1214706069876945/task/1221089446026003",
+   "links": []
+  },
+  {
+   "gid": "1219491530925446",
+   "lane": "Planning",
+   "school": "RAS",
+   "channel": "PW",
+   "rh": "",
+   "title": "NIS Callout / RFI CTA",
+   "where": "Nursing Program Pages",
+   "taskName": "CRO | RAS | PW | NIS Callout / RFI CTA | Nursing Program Pages",
+   "live": null,
+   "end": null,
+   "status": "",
+   "winner": "",
+   "device": "",
+   "metric": "",
+   "build": "",
+   "hypothesis": "",
+   "urls": [],
+   "asana": "https://app.asana.com/1/1104986434757437/project/1214706069876945/task/1219491530925446",
+   "links": []
+  },
+  {
+   "gid": "1220394918397711",
+   "lane": "QA",
+   "school": "AMU",
+   "channel": "PW",
+   "rh": "10926_B",
+   "title": "Grant Messaging",
+   "where": "homepage",
+   "taskName": "CRO | AMU | PW | Grant Messaging | homepage (10926_B)",
+   "live": null,
+   "end": null,
+   "status": "",
+   "winner": "",
+   "device": "",
+   "metric": "",
+   "build": "",
+   "hypothesis": "",
+   "urls": [],
+   "asana": "https://app.asana.com/1/1104986434757437/project/1214706069876945/task/1220394918397711",
+   "links": []
+  },
+  {
+   "gid": "1221380769608462",
+   "lane": "QA",
+   "school": "AMU",
+   "channel": "LP",
+   "rh": "RH#",
+   "title": "Sticky Bar, Compact Hero, Program Cards (mobile)",
+   "where": "/space-studies/overview",
+   "taskName": "CRO | AMU | LP | Sticky Bar, Compact Hero, Program Cards (mobile) | /space-studies/overview (RH#)",
+   "live": null,
+   "end": null,
+   "status": "",
+   "winner": "",
+   "device": "Mobile",
+   "metric": "RFI",
+   "build": "Built in Optimizely",
+   "hypothesis": "If a locked bottom bar (Request Info, Apply Now, Call) appears on mobile once the RFI form scrolls out of view on /space-studies/overview, then mobile RFI conversion rate will increase, because 57% of mobile pageviews never see the submit button and the mid page Request Information button gets only 0.81% of taps vs 4.22% on submit (Contentsquare, Oct 11 to Dec 9, 2026). Queued on this card: Compact Mobile Hero and Program Cards Up Front.",
+   "urls": [
+    "https://start.amu.apus.edu/space-studies/overview"
+   ],
+   "asana": "https://app.asana.com/1/1104986434757437/project/1214706069876945/task/1221380769608462",
+   "links": [
+    {
+     "label": "Optimizely",
+     "url": "https://app.optimizely.com/v2/projects/25399330018/experiments/5896168234811392/summary"
+    }
+   ]
+  },
+  {
+   "gid": "1221384885966624",
+   "lane": "QA",
+   "school": "RAS",
+   "channel": "LP",
+   "rh": "RH#",
+   "title": "Program Panel CTA, Compact Hero, Programs First",
+   "where": "/schools/health-sciences",
+   "taskName": "CRO | RAS | LP | Program Panel CTA, Compact Hero, Programs First | /schools/health-sciences (RH#)",
+   "live": null,
+   "end": null,
+   "status": "",
+   "winner": "",
+   "device": "All",
+   "metric": "RFI",
+   "build": "Built in Optimizely",
+   "hypothesis": "If we add a Get Info on [program] button inside each of the 15 program accordion panels on /schools/health-sciences that scrolls to the existing RFI form, then RFI conversion rate will increase, because 42% of sessions open a program panel (8,009 of 19,263 GA4 sessions) and none of the panels offers a next step, while 74% of landing sessions end on the page (Contentsquare journey, Oct 11 to Dec 9, 2026). Queued on this card: Compact Mobile Hero and Programs First (mobile).",
+   "urls": [
+    "https://info.rasmussen.edu/schools/health-sciences"
+   ],
+   "asana": "https://app.asana.com/1/1104986434757437/project/1214706069876945/task/1221384885966624",
+   "links": [
+    {
+     "label": "Optimizely",
+     "url": "https://app.optimizely.com/v2/projects/25320110923/experiments/4751286485123072/summary"
+    }
+   ]
+  },
+  {
+   "gid": "1220685315547815",
+   "lane": "Recommend Ending",
+   "school": "AMU",
+   "channel": "PW",
+   "rh": "11418",
+   "title": "Degree Finder Removal",
+   "where": "/online-bachelor-degrees/",
+   "taskName": "CRO | AMU | PW | Degree Finder Removal | /online-bachelor-degrees/ (11418)",
+   "live": "Nov 24, 2026",
+   "end": null,
+   "status": "",
+   "winner": "",
+   "device": "All",
+   "metric": "Click Thru Rate",
+   "build": "Built in Optimizely",
+   "hypothesis": "If we remove the degree finder from the hero of the AMU online bachelor's degrees overview page, then more visitors will go straight to a program page and RFI conversion will rise, because about 37% of overview visitors currently detour into the Program Finder instead of using the program list that matches their intent.",
+   "urls": [
+    "https://www.amu.apus.edu/online-bachelor-degrees/"
+   ],
+   "asana": "https://app.asana.com/1/1104986434757437/project/1214706069876945/task/1220685315547815",
+   "links": [
+    {
+     "label": "Optimizely",
+     "url": "https://app.optimizely.com/v2/projects/25247321696/experiments/5135975431536640/variations"
+    },
+    {
+     "label": "Data Studio Report",
+     "url": "https://datastudio.google.com/reporting/0bffc6da-a119-4b1f-aa28-12da9b6d433e/page/p_9gd6a5u0rd"
+    }
+   ]
+  },
+  {
+   "gid": "1218089694417807",
+   "lane": "Showcase",
+   "school": "AMU",
+   "channel": "PW",
+   "rh": "10926",
+   "title": "MultiStep Form",
+   "where": "homepage",
+   "taskName": "CRO | AMU | PW | MultiStep Form | homepage (10926)",
+   "live": "Oct 10, 2026",
+   "end": null,
+   "status": "",
+   "winner": "",
+   "device": "All",
+   "metric": "RFI",
+   "build": "Split URL",
+   "hypothesis": "If we add a multi-step form, then we will see an increase in RFI, because it is shorter and lower friction than the long form we had originally",
+   "urls": [
+    "https://www.amu.apus.edu/"
+   ],
+   "asana": "https://app.asana.com/1/1104986434757437/project/1214706069876945/task/1218089694417807",
+   "links": [
+    {
+     "label": "Optimizely",
+     "url": "https://app.optimizely.com/v2/projects/25247321696/experiments/6375094669279232/variations"
+    },
+    {
+     "label": "Data Studio Report",
+     "url": "https://datastudio.google.com/s/jhrZar2CL2c"
+    },
+    {
+     "label": "Presentation (historical, interim only)",
+     "url": "https://liveateduapus.sharepoint.com/:p:/r/sites/APEI-CRO-AMU/_layouts/15/Doc.aspx?sourcedoc=%7B7D8C21AE-24B1-4794-8F20-D1EF69D2F630%7D&file=CRO_AMU_PW_MultiStep%20Form_homepage%20(10926).pptx&action=edit&mobileredirect=true"
+    }
+   ]
+  },
+  {
+   "gid": "1218988707355171",
+   "lane": "Losers (Dev Cleanup)",
+   "school": "RAS",
+   "channel": "PW",
+   "rh": "11044B",
+   "title": "RFI Form Placement",
+   "where": "homepage",
+   "taskName": "CRO | RAS | PW | RFI Form Placement | homepage (11044B)",
+   "live": "Sep 29, 2026",
+   "end": "Oct 14, 2026",
+   "status": "Inconclusive",
+   "winner": "",
+   "device": "All",
+   "metric": "RFI",
+   "build": "Built in Optimizely",
+   "hypothesis": "If we move the RFI form higher up the new RAS homepage, then more users will submit the RFI, because they will see the form sooner without having to scroll past the Campus Programs section.",
+   "urls": [
+    "https://www.rasmussen.edu/"
+   ],
+   "asana": "https://app.asana.com/1/1104986434757437/project/1214706069876945/task/1218988707355171",
+   "links": [
+    {
+     "label": "Optimizely",
+     "url": "https://app.optimizely.com/v2/projects/25237572343/experiments/6167136647774208/summary"
+    },
+    {
+     "label": "Data Studio Report",
+     "url": "https://datastudio.google.com/u/0/reporting/d79aa611-42da-49cf-b6fc-e5d4c81ff576/page/p_b156f7tmmd?s=sKxyFrq5ihg"
+    },
+    {
+     "label": "Post-Test Presentation",
+     "url": "https://liveateduapus.sharepoint.com/:p:/r/sites/APEI-CRO-AMU/_layouts/15/Doc.aspx?sourcedoc=%7B7B3D1CDB-5E14-402E-B78B-271150ACDF2E%7D&file=CRO_RAS_PW_RFI%20Form%20Placement_homepage%20(11044B).pptx&action=edit&mobileredirect=true"
+    }
+   ]
+  }
+ ]
+}
