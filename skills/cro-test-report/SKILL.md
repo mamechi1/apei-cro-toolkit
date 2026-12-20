@@ -106,8 +106,9 @@ abDaily) with:
 - the approved clean test window (Date rule above).
 
 Access hierarchy: **GA MCP → direct Data API (PowerShell fallback in ga4_queries.md)
-→ Codex (internal browser) with GA4 open.** Claude stays MCP-only and never drives a
-browser. Windsor.ai is retired — never reference or attempt it.
+→ browser-apei (Claude's Playwright browser for APEI) with GA4 open.** Codex's
+internal browser is used only as a specific necessary fallback (for example when
+browser-apei is unavailable). Windsor.ai is retired — never reference or attempt it.
 Zero audiences returned → Optimizely audience-name fallback (see ga4_queries.md).
 Personalization audiences of the same test are included as extra variation rows.
 
