@@ -1,5 +1,5 @@
 {
- "checked": "December 17, 2026, 4:10 AM CT",
+ "checked": "December 21, 2026, 4:10 AM CT",
  "source": "Asana project 1214706069876945",
  "lanes": [
   {
@@ -60,27 +60,6 @@
  ],
  "tests": [
   {
-   "gid": "1221089446026003",
-   "lane": "Planning",
-   "school": "RAS",
-   "channel": "LP",
-   "rh": "11404",
-   "title": "Florida State Landing Page (Holiday Test)",
-   "where": "URL TBD",
-   "taskName": "CRO | RAS | LP | Florida State Landing Page (Holiday Test) | URL TBD (11404)",
-   "live": null,
-   "end": null,
-   "status": "",
-   "winner": "",
-   "device": "",
-   "metric": "",
-   "build": "",
-   "hypothesis": "",
-   "urls": [],
-   "asana": "https://app.asana.com/1/1104986434757437/project/1214706069876945/task/1221089446026003",
-   "links": []
-  },
-  {
    "gid": "1219491530925446",
    "lane": "Planning",
    "school": "RAS",
@@ -114,13 +93,20 @@
    "end": null,
    "status": "",
    "winner": "",
-   "device": "",
+   "device": "All",
    "metric": "",
-   "build": "",
+   "build": "Built in Optimizely",
    "hypothesis": "",
-   "urls": [],
+   "urls": [
+    "https://www.amu.apus.edu/"
+   ],
    "asana": "https://app.asana.com/1/1104986434757437/project/1214706069876945/task/1220394918397711",
-   "links": []
+   "links": [
+    {
+     "label": "Optimizely",
+     "url": "https://app.optimizely.com/v2/projects/25247321696/experiments/6181728161628160/variations"
+    }
+   ]
   },
   {
    "gid": "1221380769608462",
@@ -151,6 +137,34 @@
    ]
   },
   {
+   "gid": "1221671174348622",
+   "lane": "QA",
+   "school": "RAS",
+   "channel": "LP",
+   "rh": "RH#",
+   "title": "(ADHOC) Form in Hero (desktop)",
+   "where": "/overview",
+   "taskName": "CRO | RAS | LP | (ADHOC) Form in Hero (desktop) | /overview (RH#)",
+   "live": null,
+   "end": null,
+   "status": "",
+   "winner": "",
+   "device": "Desktop",
+   "metric": "RFI",
+   "build": "Built in Optimizely",
+   "hypothesis": "If we move the existing RFI form into the hero on desktop and move the hero photo into the second section, then the desktop RFI rate will increase, because the form currently starts a full screen down and desktop RFI rate on this page is 3.32% (Nov 20 to Dec 17, 2026) vs 6.03% on the same weekdays in 2025 (GA4, landing page sessions).",
+   "urls": [
+    "https://info.rasmussen.edu/overview"
+   ],
+   "asana": "https://app.asana.com/1/1104986434757437/project/1214706069876945/task/1221671174348622",
+   "links": [
+    {
+     "label": "Optimizely",
+     "url": "https://app.optimizely.com/v2/projects/25320110923/experiments/5799277631373312/summary"
+    }
+   ]
+  },
+  {
    "gid": "1221384885966624",
    "lane": "QA",
    "school": "RAS",
@@ -175,6 +189,38 @@
     {
      "label": "Optimizely",
      "url": "https://app.optimizely.com/v2/projects/25320110923/experiments/4751286485123072/summary"
+    }
+   ]
+  },
+  {
+   "gid": "1221089446026003",
+   "lane": "Live",
+   "school": "RAS",
+   "channel": "LP",
+   "rh": "11404",
+   "title": "Florida State Landing Page (Holiday Test)",
+   "where": "/campus/florida",
+   "taskName": "CRO | RAS | LP | Florida State Landing Page (Holiday Test) | /campus/florida (11404)",
+   "live": "Dec 16, 2026",
+   "end": null,
+   "status": "",
+   "winner": "",
+   "device": "All",
+   "metric": "RFI",
+   "build": "Split URL",
+   "hypothesis": "",
+   "urls": [
+    "https://info.rasmussen.edu/campus/florida"
+   ],
+   "asana": "https://app.asana.com/1/1104986434757437/project/1214706069876945/task/1221089446026003",
+   "links": [
+    {
+     "label": "Optimizely",
+     "url": "https://app.optimizely.com/v2/projects/25320110923/experiments/6709736433778688/variations"
+    },
+    {
+     "label": "Data Studio Report",
+     "url": "https://datastudio.google.com/s/jIbLcFjePgo"
     }
    ]
   },
@@ -220,7 +266,7 @@
    "where": "homepage",
    "taskName": "CRO | AMU | PW | MultiStep Form | homepage (10926)",
    "live": "Oct 10, 2026",
-   "end": null,
+   "end": "Nov 23, 2026",
    "status": "",
    "winner": "",
    "device": "All",
