@@ -1,5 +1,5 @@
 {
- "checked": "December 21, 2026, 4:10 AM CT",
+ "checked": "December 24, 2026, 4:09 AM CT",
  "source": "Asana project 1214706069876945",
  "lanes": [
   {
@@ -82,7 +82,7 @@
   },
   {
    "gid": "1220394918397711",
-   "lane": "QA",
+   "lane": "Live",
    "school": "AMU",
    "channel": "PW",
    "rh": "10926_B",
@@ -94,9 +94,9 @@
    "status": "",
    "winner": "",
    "device": "All",
-   "metric": "",
+   "metric": "RFI",
    "build": "Built in Optimizely",
-   "hypothesis": "",
+   "hypothesis": "If we replace the Monthly Start Dates copy beside the homepage multistep form with grant messaging, then we will see an increase in RFI, because stronger copy next to the form gives visitors a reason to complete it",
    "urls": [
     "https://www.amu.apus.edu/"
    ],
@@ -110,7 +110,7 @@
   },
   {
    "gid": "1221380769608462",
-   "lane": "QA",
+   "lane": "Live",
    "school": "AMU",
    "channel": "LP",
    "rh": "RH#",
@@ -138,7 +138,7 @@
   },
   {
    "gid": "1221671174348622",
-   "lane": "QA",
+   "lane": "Live",
    "school": "RAS",
    "channel": "LP",
    "rh": "RH#",
@@ -161,34 +161,6 @@
     {
      "label": "Optimizely",
      "url": "https://app.optimizely.com/v2/projects/25320110923/experiments/5799277631373312/summary"
-    }
-   ]
-  },
-  {
-   "gid": "1221384885966624",
-   "lane": "QA",
-   "school": "RAS",
-   "channel": "LP",
-   "rh": "RH#",
-   "title": "Program Panel CTA, Compact Hero, Programs First",
-   "where": "/schools/health-sciences",
-   "taskName": "CRO | RAS | LP | Program Panel CTA, Compact Hero, Programs First | /schools/health-sciences (RH#)",
-   "live": null,
-   "end": null,
-   "status": "",
-   "winner": "",
-   "device": "All",
-   "metric": "RFI",
-   "build": "Built in Optimizely",
-   "hypothesis": "If we add a Get Info on [program] button inside each of the 15 program accordion panels on /schools/health-sciences that scrolls to the existing RFI form, then RFI conversion rate will increase, because 42% of sessions open a program panel (8,009 of 19,263 GA4 sessions) and none of the panels offers a next step, while 74% of landing sessions end on the page (Contentsquare journey, Oct 11 to Dec 9, 2026). Queued on this card: Compact Mobile Hero and Programs First (mobile).",
-   "urls": [
-    "https://info.rasmussen.edu/schools/health-sciences"
-   ],
-   "asana": "https://app.asana.com/1/1104986434757437/project/1214706069876945/task/1221384885966624",
-   "links": [
-    {
-     "label": "Optimizely",
-     "url": "https://app.optimizely.com/v2/projects/25320110923/experiments/4751286485123072/summary"
     }
    ]
   },
@@ -221,6 +193,34 @@
     {
      "label": "Data Studio Report",
      "url": "https://datastudio.google.com/s/jIbLcFjePgo"
+    }
+   ]
+  },
+  {
+   "gid": "1221384885966624",
+   "lane": "Live",
+   "school": "RAS",
+   "channel": "LP",
+   "rh": "RH#",
+   "title": "Program Panel CTA, Compact Hero, Programs First",
+   "where": "/schools/health-sciences",
+   "taskName": "CRO | RAS | LP | Program Panel CTA, Compact Hero, Programs First | /schools/health-sciences (RH#)",
+   "live": null,
+   "end": null,
+   "status": "",
+   "winner": "",
+   "device": "All",
+   "metric": "RFI",
+   "build": "Built in Optimizely",
+   "hypothesis": "If we add a Get Info on [program] button inside each of the 15 program accordion panels on /schools/health-sciences that scrolls to the existing RFI form, then RFI conversion rate will increase, because 42% of sessions open a program panel (8,009 of 19,263 GA4 sessions) and none of the panels offers a next step, while 74% of landing sessions end on the page (Contentsquare journey, Oct 11 to Dec 9, 2026). Queued on this card: Compact Mobile Hero and Programs First (mobile).",
+   "urls": [
+    "https://info.rasmussen.edu/schools/health-sciences"
+   ],
+   "asana": "https://app.asana.com/1/1104986434757437/project/1214706069876945/task/1221384885966624",
+   "links": [
+    {
+     "label": "Optimizely",
+     "url": "https://app.optimizely.com/v2/projects/25320110923/experiments/4751286485123072/summary"
     }
    ]
   },
